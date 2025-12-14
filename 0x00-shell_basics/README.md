@@ -1,1 +1,1 @@
-"# 0x00-shell_basics: Introduction to the Shell" 
+"# 0x00-shell_basics" 
